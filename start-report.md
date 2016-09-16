@@ -18,7 +18,7 @@ Hardware will be ready by December 2016. Programming will be done during the nex
 Components used:
 - RaspberryPi 2
 - RaspberryPi camera
-- 2x servo motors
+- 2x servo motors, maybe http://fi.farnell.com/trinamic/qsh4218-41-10-035/stepper-motor-1-8deg-1a-0-35nm/dp/1010726
 - a server computer, possibly on DigitalOcean
 
 # Calculate the cost of the project
