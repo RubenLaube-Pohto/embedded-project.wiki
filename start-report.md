@@ -1,28 +1,33 @@
 # Choose a project work
 
-Computer vision project with RaspberryPi. Camera facing can be controlled with two servo motors on the x and y axels. UI will be available as a web service on a computer that receives image stream from the RaspberryPi. The image stream will be processed in order to provide some sort of object recognition.
+Computer vision project with RaspberryPi.
+
+The camera of a RaspberryPi is used to capture image data which is then streamed to a web server. On the web server the video stream is processed with an object recognition algorithm. The processed stream and an UI will be available as a web service over the Internet.
+
+The service should scale with the addition of other RaspberryPis by displaying them on the UI as made available.
 
 # Design schedule
 
 Hardware will be ready by December 2016. Programming will be done during the next spring.
 
-# Type up block diagram of the project
+# Type up a block diagram of the project
 
 # Test for design (design the test method)
 
-- Camera works
-
+- Camera works and is able to capture image data
 
 # Find out order numbers of the needed components, sensors
 
 Components used:
-- RaspberryPi 2
-- RaspberryPi camera
-- 2x servo motors, maybe http://fi.farnell.com/trinamic/qsh4218-41-10-035/stepper-motor-1-8deg-1a-0-35nm/dp/1010726
+- 1 + n RaspberryPi 2 with camera
 - a server computer, possibly on DigitalOcean
 
 # Calculate the cost of the project
 
+RaspberryPis are provided by the school. The server can be run with GitHub Student Pack. No other costs for the project.
+
 # Evaluate the bottle necks of the project
 
-ei oo
+- Server processing capacity. Low end server can't process all the data fast enough and a more powerful one costs more.
+- Network connectivity issues. Stream needs a reliable connection to the server.
+- Technical knowledge of the team members.
