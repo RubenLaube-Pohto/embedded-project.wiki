@@ -1,4 +1,4 @@
-# Choose a project work
+# Chosen project work
 
 Computer vision project with RaspberryPi.
 
@@ -12,11 +12,14 @@ Hardware will be ready by December 2016. Programming will be done during the nex
 
 # Type up a block diagram of the project
 
+![block diagram](block-diagram.png)
+
 # Test for design (design the test method)
 
 - Camera works and is able to capture image data
+- Server is up and running
 
-# Find out order numbers of the needed components, sensors
+# Hardware needed
 
 Components used:
 - 1 + n RaspberryPi 2 with camera
