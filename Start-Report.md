@@ -12,6 +12,10 @@ Hardware will be ready by December 2016. Programming will be done during the nex
 
 # Type up a block diagram of the project
 
+![Module](module-diagram.png)
+
+![System](system-diagram.png)
+
 ![block diagram](block-diagram.png)
 
 # Test for design (design the test method)
