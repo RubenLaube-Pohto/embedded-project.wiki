@@ -8,7 +8,7 @@ Yes.
 
 No.
 
-# Do you need some special kills or recourses for the project?
+# Do you need some special skills or recourses for the project?
 
 No.
 
