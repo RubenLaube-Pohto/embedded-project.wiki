@@ -8,7 +8,7 @@ The service should scale with the addition of other RaspberryPis by displaying t
 
 # Design schedule
 
-Hardware will be ready by December 2016. Programming will be done during the next spring.
+Hardware will be ready by December 2016. Programming will be done during the next spring. RaspberryPis are easy to set up and servers are quick to fire up on DigitalOcean.
 
 # Type up a block diagram of the project
 
@@ -17,6 +17,7 @@ Hardware will be ready by December 2016. Programming will be done during the nex
 # Test for design (design the test method)
 
 - Camera works and is able to capture image data
+- WLAN works, RasPi is able to reach internet
 - Server is up and running
 
 # Hardware needed
