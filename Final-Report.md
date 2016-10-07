@@ -8,6 +8,12 @@ See [Start Report](start-report).
 
 # Test your product acording to your test protocol
 
+## Server Setup
+
+```shell
+sudo apt install ffmpeg
+```
+
 kamera toimii, kuva siirtyy serverille
 
 # Summary
