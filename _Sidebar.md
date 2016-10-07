@@ -1,3 +1,3 @@
-* [Start Report](start-report)
-* [Middle Report](middle-report)
-* [Final Report](final-report)
+[Start Report](start-report)
+[Middle Report](middle-report)
+[Final Report](final-report)
