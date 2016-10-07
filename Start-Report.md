@@ -11,9 +11,9 @@ The service should scale with the addition of other RaspberryPis by displaying t
 Hardware will be ready by December 2016. Programming will be done during the next spring. RaspberryPis are easy to set up and servers are quick to fire up on DigitalOcean.
 
 # Type up a block diagram of the project
-
+## Module
 ![Module](module-diagram.png)
-
+## System
 ![System](system-diagram.png)
 
 ![block diagram](block-diagram.png)
