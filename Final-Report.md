@@ -14,7 +14,7 @@ See [Start Report](start-report).
 sudo apt install ffmpeg
 ```
 
-Default configuration file: `/etc/ffserver.conf`
+Default configuration file: `/etc/ffserver.conf`. See `example-ffserver.config` in source code for further info.
 
 kamera toimii, kuva siirtyy serverille
 
