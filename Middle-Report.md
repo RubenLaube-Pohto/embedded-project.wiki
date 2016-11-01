@@ -1,7 +1,5 @@
 # Middle Report
 
-Type up the next report before 31.10.2016
-
 ## Are you on your project work schedule?
 
 By using RaspberryPis we have our hardware ready. Perhaps we'll make casing for a RaspberryPi and it's camera module but it is not required for a functioning product.
