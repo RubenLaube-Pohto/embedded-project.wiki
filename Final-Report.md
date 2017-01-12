@@ -1,12 +1,26 @@
-# Overwiev of the project
+# Overview of the project
 
 # The project plan
 
 See [Start Report](start-report).
 
-# Implementetion of the project plan
+# Implementation of the project plan
 
-# Test your product acording to your test protocol
+Video stream is sent from a RaspberryPi to the backend server where it is processed by object recognition algorithms. Then a user can view the stream and additional user interface through a browser.
+
+Technologies used:
+
+| Component | Tech | Notes |
+| :---: | :---: | :--- |
+| RaspberryPi | Python? | Streaming service |
+| Backend server | ffmpeg, node?, other libs? | Stream processing, Http server |
+| Client | angular? | Browser client for user |
+
+# Test your product according to your test protocol
+
+Testing will mostly be done manually in order to confirm that the main features are working as intended.
+
+At this point we were able to have a RaspberryPi send video over the internet to a server on DigitalOcean. Then we were able to view the stream with a simple ffmpeg client.
 
 ## Server Setup
 
@@ -16,7 +30,6 @@ sudo apt install ffmpeg
 
 Default configuration file: `/etc/ffserver.conf`. See `example-ffserver.config` in source code for further info.
 
-kamera toimii, kuva siirtyy serverille
-
 # Summary
 
+As an end result a user can view a video stream sent by a RaspberryPi over the internet. The stream is processed in order to provide the user with an UI displaying the moving objects in a scene inside distinct UI components.
