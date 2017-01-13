@@ -1,10 +1,10 @@
-# Overview of the project
+# Overview of the Project
 
-# The project plan
+## The Project Plan
 
 See [Start Report](start-report).
 
-# Implementation of the project plan
+## Implementation of the Project Plan
 
 Video stream is sent from a RaspberryPi to the backend server where it is processed by object recognition algorithms. Then a user can view the stream and additional user interface through a browser.
 
@@ -16,7 +16,7 @@ Technologies used:
 | Backend server | ffmpeg, node?, other libs? | Stream processing, Http server |
 | Client | angular? | Browser client for user |
 
-# Test your product according to your test protocol
+## Test your product according to your test protocol
 
 Testing will mostly be done manually in order to confirm that the main features are working as intended.
 
@@ -30,6 +30,10 @@ sudo apt install ffmpeg
 
 Default configuration file: `/etc/ffserver.conf`. See `example-ffserver.config` in source code for further info.
 
-# Summary
+## Problems
 
-As an end result a user can view a video stream sent by a RaspberryPi over the internet. The stream is processed in order to provide the user with an UI displaying the moving objects in a scene inside distinct UI components.
+Video seemed to lag a lot and the time between image capture and display on browser increased linearly for the duration of the stream. Most likely it's an issue with our streaming settings and the capabilities of the server used.
+
+## Summary
+
+As an end result a user can view a video stream sent by a RaspberryPi over the internet. The stream will be processed in order to provide the user with an UI displaying the moving objects in a scene inside distinct UI components.
