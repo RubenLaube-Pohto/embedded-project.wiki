@@ -34,6 +34,10 @@ Default configuration file: `/etc/ffserver.conf`. See `example-ffserver.config` 
 
 Video seemed to lag a lot and the time between image capture and display on browser increased linearly for the duration of the stream. Most likely it's an issue with our streaming settings and the capabilities of the server used.
 
+## Future Plans
+
+IBM's Bluemix could be used for providing the backend and frontend servers. Also the Visual Recognition service could be something to look into.
+
 ## Summary
 
 As an end result a user can view a video stream sent by a RaspberryPi over the internet. The stream will be processed in order to provide the user with an UI displaying the moving objects in a scene inside distinct UI components.
