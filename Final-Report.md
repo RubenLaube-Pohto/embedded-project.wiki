@@ -20,9 +20,9 @@ Technologies used:
 
 Testing will mostly be done manually in order to confirm that the main features are working as intended.
 
-At this point we were able to have a RaspberryPi send video over the internet to a server on DigitalOcean. Then we were able to view the stream with a simple ffmpeg client.
+At this point a RaspberryPi was able to send video over the internet to a server on DigitalOcean. Then it was possible to view the stream with a simple ffmpeg client.
 
-## Server Setup
+### Server Setup for Testing
 
 ```shell
 sudo apt install ffmpeg
