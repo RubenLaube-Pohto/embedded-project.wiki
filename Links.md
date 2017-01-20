@@ -1,0 +1,3 @@
+- [avconv](https://libav.org/documentation/avconv.html)
+- [raspvid](https://www.raspberrypi.org/documentation/raspbian/applications/camera.md)
+- [Live Stream to YouTube With a Raspberry Pi ](http://www.makeuseof.com/tag/live-stream-youtube-raspberry-pi/)
