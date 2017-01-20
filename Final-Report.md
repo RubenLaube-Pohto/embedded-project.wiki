@@ -26,6 +26,8 @@ At this point a RaspberryPi was able to send video over the internet to a server
 
 ```shell
 sudo apt install ffmpeg
+ffserver
+# Open [address]/stat.html
 ```
 
 Default configuration file: `/etc/ffserver.conf`. See `example-ffserver.config` in source code for further info.
