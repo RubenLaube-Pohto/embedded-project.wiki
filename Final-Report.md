@@ -48,6 +48,8 @@ Default configuration file: `/etc/ffserver.conf`. See `example-ffserver.config` 
 
 Video seemed to lag a lot and the time between image capture and display on browser increased linearly for the duration of the stream. Most likely it's an issue with our streaming settings and the capabilities of the server used.
 
+Original idea was to stream video from multiple devices but this could lead to performance issues. Because the available resources are not that high, the design was changed to have still images locally on devices and then have the video stream on demand.
+
 ## Future Plans
 
 IBM's Bluemix could be used for providing the backend and frontend servers. Also the Visual Recognition service could be something to look into.
