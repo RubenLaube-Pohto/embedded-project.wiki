@@ -12,9 +12,21 @@ Technologies used:
 
 | Component | Tech | Notes |
 | :---: | :---: | :--- |
-| RaspberryPi | Python? | Streaming service |
-| Backend server | ffmpeg, node?, other libs? | Stream processing, Http server |
+| RaspberryPi | Python, ffmpeg, IBM Bluemix IoT, Node-RED, OpenCV | Streaming service |
+| Backend server | ffmpeg, nodejs, OpenCV | Stream processing, Http server |
 | Client | angular? | Browser client for user |
+
+### RaspberryPi
+
+The RaspberryPi will initially capture video and monitor for movement. If movement is detected, a message is sent to the backend from which message travels to the frontend client app. Then the user can choose to view the stream.
+
+### Backend
+
+Backend handles the messages between RaspberryPi(s) and frontend. Backend is responsible for visual recognition.
+
+### Frontend Client
+
+Client provides a user interface for the user.
 
 ## Test your product according to your test protocol
 
