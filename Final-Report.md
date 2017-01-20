@@ -13,8 +13,8 @@ Technologies used:
 | Component | Tech | Notes |
 | :---: | :---: | :--- |
 | RaspberryPi | Python, ffmpeg, IBM Bluemix IoT, Node-RED, OpenCV | Streaming service |
-| Backend server | ffmpeg, nodejs, OpenCV | Stream processing, Http server |
-| Client | angular? | Browser client for user |
+| Backend server | ffmpeg, nodejs, OpenCV, IBM Bluemix, Watson, etc. | Stream processing, Http server |
+| Client | angular, IBM Bluemix | Browser client for user |
 
 ### RaspberryPi
 
